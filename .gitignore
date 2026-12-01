@@ -1,0 +1,9 @@
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+.vscode/
+__pycache__/
+results.csv
+final_bodies.csv
